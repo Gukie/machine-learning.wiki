@@ -1,7 +1,8 @@
-- 1. default inherit from Object
-- 2. attributes will be defined in constructor
-- 3. every method in class, will have a parameter named 'self', which is the reference of object invoke current method.
-- 4. default, the attribute/method will be public, to make it private, add 2 underscore character in prefix.
+- default inherit from Object
+- attributes will be defined in constructor
+- every method in class, will have a parameter named 'self', which is the reference of object invoke current method.
+- default, the attribute/method will be public, to make it private, add 2 underscore character in prefix.
+- method name with leading and tailing 2 underscore is not private, it is public
 
 
 Class definition
@@ -20,6 +21,9 @@ class Car:
 
     def showProfit2Boss(self):
         return self.__getProfit()
+
+    def __notPrivate__(self): # this method is not private,  it is public
+        print("not private")
 
 ```
 
